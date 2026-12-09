@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-Shirt Details</title>
+    <style>
+         body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f3f7;
+            color: #fff;
+            text-align: center;
+        }
+
+        header {
+            background-color: #6a0dad;
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .product-detail {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .product-detail img {
+            width: 100%;
+            max-width: 400px;
+            margin: 20px 0;
+        }
+        .product-detail h3 {
+            font-size: 24px;
+            color: #333;
+        }
+        .product-detail p {
+            font-size: 18px;
+            color: #777;
+        }
+        .product-detail .price {
+            font-size: 20px;
+            color: #ff4500;
+            margin: 20px 0;
+        }
+        .product-detail button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #6a0dad;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .product-detail button:hover {
+            background-color: #4b0082;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav {
+            display: flex;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alexa Store</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Contact</a>
+            <a href="#" id="cart-icon"><img src="images/cart.png" alt="Cart" /></a>
+    </header>
+    <div class="product-detail">
+        <img src="images/product1.jpg" alt="T-Shirt">
+        <h3>T-Shirt</h3>
+        <p>A comfortable and stylish T-shirt, perfect for casual wear. Available in multiple sizes and colors.</p>
+        <p class="price">$19.99</p>
+        <button>Buy Now</button>
+    </div>
+</body>
+</html>
